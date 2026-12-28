@@ -8,7 +8,7 @@
 
 *Formalized MDP environments, three-layer process reward, and complete policy optimization pipeline*
 
-[Quick Start](#quick-start) · [Architecture](#architecture) · [Key Innovations](#key-innovations) · [Components](#components) · [Ecosystem](#ecosystem)
+[Project Page](https://knowlyr.com/en/opensource/knowlyr-gym.html) · [GitHub](https://github.com/knowlyr/knowlyr-gym) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Key Innovations](#key-innovations) · [Components](#components) · [Ecosystem](#ecosystem)
 
 </div>
 
@@ -111,10 +111,14 @@ pip install knowlyr-hub[all]
 | Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation |
 | Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis |
 | Audit | **ModelAudit** | Distillation detection, model fingerprinting |
-| Deliberation | **Crew** | Adversarial multi-agent deliberation · persistent memory evolution |
+| Deliberation | **ensoul** | Adversarial multi-agent deliberation · persistent memory evolution |
 | Identity | **knowlyr-id** | Identity system + AI employee runtime |
 | Agent Training | **knowlyr-gym** | Gymnasium-style RL framework for LLM agent training |
 
 <div align="center">
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — gymnasium-style RL framework for LLM agent training</sub>
+<br/>
+<a href="https://knowlyr.com/en/opensource/knowlyr-gym.html">Project Page</a> · <a href="https://github.com/knowlyr/knowlyr-gym">GitHub</a>
+<br/><br/>
+<sub>knowlyr-gym — gymnasium-style RL framework for LLM agent training</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [
-    { name = "Liu Kai", email = "mrliukai@gmail.com" }
+    { name = "Knowlyr" }
 ]
 keywords = ["agent-reward", "process-reward", "rubric", "llm-judge", "reinforcement-learning", "code-agent", "ai"]
 classifiers = [
@@ -45,10 +45,10 @@ knowlyr-reward = "agentreward.cli:main"
 knowlyr-reward = "agentreward.mcp_server:serve"
 
 [project.urls]
-Homepage = "https://github.com/liuxiaotong/knowlyr-gym"
-Documentation = "https://github.com/liuxiaotong/knowlyr-gym/tree/main/packages/reward"
-Repository = "https://github.com/liuxiaotong/knowlyr-gym"
-Issues = "https://github.com/liuxiaotong/knowlyr-gym/issues"
+Homepage = "https://knowlyr.com/opensource/knowlyr-gym.html"
+Documentation = "https://github.com/knowlyr/knowlyr-gym/tree/main/packages/reward"
+Repository = "https://github.com/knowlyr/knowlyr-gym"
+Issues = "https://github.com/knowlyr/knowlyr-gym/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/agentreward"]

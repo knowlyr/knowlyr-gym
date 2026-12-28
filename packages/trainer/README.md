@@ -1,6 +1,6 @@
 # knowlyr-trainer
 
-纯 PyTorch Agent 轨迹训练工具 — SFT / DPO / GRPO，无缝对接 `knowlyr-hub` 导出的数据集。
+纯 PyTorch Agent 轨迹训练工具 — SFT / DPO / GRPO，无缝对接 `knowlyr-hub` 导出的数据集。所属项目：[knowlyr-gym](https://knowlyr.com/opensource/knowlyr-gym.html)（[GitHub](https://github.com/knowlyr/knowlyr-gym)）。
 
 **Agent 训练增强**: 多轮对话格式、观察 token 遮蔽、步骤级 reward 加权、长轨迹分块、课程学习。
 
@@ -184,3 +184,10 @@ A_{i,j} = A_trajectory_i × (r_{step_j} / mean(r_steps))
 ## License
 
 MIT
+
+---
+
+<div align="center">
+<sub><a href="https://knowlyr.com/opensource/knowlyr-gym.html">knowlyr-gym</a> — PyTorch Agent 轨迹训练工具</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
+</div>

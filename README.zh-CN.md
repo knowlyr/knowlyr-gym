@@ -18,7 +18,6 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/liuxiaotong/knowlyr-gym/actions/workflows/ci.yml/badge.svg)](https://github.com/liuxiaotong/knowlyr-gym/actions/workflows/ci.yml)
 <br/>
 [![Tests](https://img.shields.io/badge/tests-771_passed-brightgreen.svg)](#开发)
 [![Packages](https://img.shields.io/badge/packages-6-orange.svg)](#组件)
@@ -27,7 +26,7 @@
 [![Training](https://img.shields.io/badge/training-SFT_/_DPO_/_GRPO-blueviolet.svg)](#策略优化)
 [![Enhancements](https://img.shields.io/badge/agent_enhancements-6-yellow.svg)](#agent-训练增强)
 
-[摘要](#摘要) · [问题陈述](#问题陈述) · [MDP 形式化](#mdp-形式化) · [架构](#架构) · [核心创新](#核心创新) · [组件](#组件) · [快速开始](#快速开始) · [生态系统](#生态系统) · [参考文献](#参考文献)
+[官网介绍](https://knowlyr.com/opensource/knowlyr-gym.html) · [摘要](#摘要) · [问题陈述](#问题陈述) · [MDP 形式化](#mdp-形式化) · [架构](#架构) · [核心创新](#核心创新) · [组件](#组件) · [快速开始](#快速开始) · [生态系统](#生态系统) · [参考文献](#参考文献)
 
 </div>
 
@@ -390,7 +389,7 @@ pip install knowlyr-trainer[wandb]   # Weights & Biases 日志
 ## 开发 / Development
 
 ```bash
-git clone https://github.com/liuxiaotong/knowlyr-gym.git
+git clone https://github.com/knowlyr/knowlyr-gym.git
 cd knowlyr-gym
 
 make install-dev        # 开发模式安装全部包
@@ -438,12 +437,12 @@ graph LR
 | 层 | 项目 | 描述 | 仓库 |
 |:---|:---|:---|:---|
 | 发现 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/liuxiaotong/data-synth) · [GitHub](https://github.com/liuxiaotong/data-label) |
-| 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/liuxiaotong/data-check) |
-| 审计 | **ModelAudit** | 蒸馏检测、模型指纹 | [GitHub](https://github.com/liuxiaotong/model-audit) |
-| 协商 | **Crew** | 对抗式多智能体协商 · 持久记忆进化 · MCP 原生 | [GitHub](https://github.com/liuxiaotong/knowlyr-crew) |
-| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | [GitHub](https://github.com/liuxiaotong/knowlyr-id) |
+| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
+| 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
+| 审计 | **ModelAudit** | 蒸馏检测、模型指纹 | [GitHub](https://github.com/knowlyr/model-audit) |
+| 协商 | **ensoul** | 对抗式多智能体协商 · 持久记忆进化 · MCP 原生 | [GitHub](https://github.com/knowlyr/ensoul) |
+| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | — |
 | Agent 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO | 当前项目 |
 
 ---
@@ -468,5 +467,6 @@ graph LR
 ---
 
 <div align="center">
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — Gymnasium 风格 LLM Agent 训练 RL 框架</sub>
+<sub><a href="https://knowlyr.com/opensource/knowlyr-gym.html">knowlyr-gym</a> — Gymnasium 风格 LLM Agent 训练 RL 框架</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

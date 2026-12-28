@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-4_Tools-purple.svg)](#mcp-server)
 
-[快速开始](#快速开始) · [三层架构](#三层架构) · [Rubric 体系](#rubric-体系) · [MCP Server](#mcp-server) · [Data Pipeline 生态](#data-pipeline-生态)
+[官网介绍](https://knowlyr.com/opensource/knowlyr-gym.html) · [快速开始](#快速开始) · [三层架构](#三层架构) · [Rubric 体系](#rubric-体系) · [MCP Server](#mcp-server) · [Data Pipeline 生态](#data-pipeline-生态)
 
 </div>
 
@@ -323,15 +323,15 @@ graph LR
 | 层 | 项目 | 说明 | 仓库 |
 |---|---|---|---|
 | 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/liuxiaotong/data-synth) |
-| 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/liuxiaotong/data-label) |
-| 质检 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/liuxiaotong/data-check) |
-| 质检 | **ModelAudit** | 蒸馏检测、模型指纹、身份验证 | [GitHub](https://github.com/liuxiaotong/model-audit) |
-| Agent | **AgentSandbox** | Docker 执行沙箱、轨迹重放 | [GitHub](https://github.com/liuxiaotong/agent-sandbox) |
-| Agent | **AgentRecorder** | 标准化轨迹录制、多框架适配 | [GitHub](https://github.com/liuxiaotong/agent-recorder) |
+| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/knowlyr/data-synth) |
+| 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/knowlyr/data-label) |
+| 质检 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
+| 质检 | **ModelAudit** | 蒸馏检测、模型指纹、身份验证 | [GitHub](https://github.com/knowlyr/model-audit) |
+| Agent | **AgentSandbox** | Docker 执行沙箱、轨迹重放 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/sandbox) |
+| Agent | **AgentRecorder** | 标准化轨迹录制、多框架适配 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/recorder) |
 | Agent | **AgentReward** | 过程级 Reward、Rubric 多维评估 | You are here |
-| 编排 | **TrajectoryHub** | Pipeline 编排、数据集导出 | [GitHub](https://github.com/liuxiaotong/agent-trajectory-hub) |
+| 编排 | **TrajectoryHub** | Pipeline 编排、数据集导出 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/hub) |
 
 ### 端到端工作流 / End-to-end Flow
 
@@ -487,5 +487,6 @@ src/agentreward/
 ---
 
 <div align="center">
-<sub>评估 Agent 不仅做对了什么，还评估怎么做的</sub>
+<sub><a href="https://knowlyr.com/opensource/knowlyr-gym.html">knowlyr-gym</a> — 评估 Agent 不仅做对了什么，还评估怎么做的</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

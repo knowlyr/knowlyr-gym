@@ -8,7 +8,7 @@
 
 *形式化 MDP 环境、三层过程奖励、完整策略优化管线*
 
-[快速开始](#快速开始) · [架构](#架构) · [核心创新](#核心创新) · [组件](#组件) · [生态系统](#生态系统)
+[官网介绍](https://knowlyr.com/opensource/knowlyr-gym.html) · [GitHub](https://github.com/knowlyr/knowlyr-gym) · [快速开始](#快速开始) · [架构](#架构) · [核心创新](#核心创新) · [组件](#组件) · [生态系统](#生态系统)
 
 </div>
 
@@ -111,10 +111,14 @@ pip install knowlyr-hub[all]
 | 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 |
 | 质量 | **DataCheck** | 规则验证、重复检测、分布分析 |
 | 审计 | **ModelAudit** | 蒸馏检测、模型指纹 |
-| 协商 | **Crew** | 对抗式多智能体协商 · 持久记忆进化 |
+| 协商 | **ensoul** | 对抗式多智能体协商 · 持久记忆进化 |
 | 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 |
 | Agent 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO |
 
 <div align="center">
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — Gymnasium 风格 LLM Agent 训练 RL 框架</sub>
+<br/>
+<a href="https://knowlyr.com/opensource/knowlyr-gym.html">官网介绍</a> · <a href="https://github.com/knowlyr/knowlyr-gym">GitHub</a>
+<br/><br/>
+<sub>knowlyr-gym — Gymnasium 风格 LLM Agent 训练 RL 框架</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

@@ -2,6 +2,8 @@
 
 **Agent 轨迹工具链 — 环境、录制、奖励、训练**
 
+[官网介绍](https://knowlyr.com/opensource/knowlyr-gym.html) · [GitHub](https://github.com/knowlyr/knowlyr-gym) · [Knowlyr（集识光年）](https://knowlyr.com) · [Seven Eighths Lab](https://knowlyrlab.com)
+
 knowlyr-gym 是一个 monorepo，包含 6 个独立 Python 包，覆盖 Agent 轨迹数据的完整生命周期：
 
 ```
