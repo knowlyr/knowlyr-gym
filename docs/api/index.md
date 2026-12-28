@@ -1,6 +1,6 @@
 # API Reference
 
-knowlyr-agent 的 6 个子包 API 文档，从 docstring 自动生成。
+knowlyr-gym 的 6 个子包 API 文档，从 docstring 自动生成。
 
 ## 包速查
 

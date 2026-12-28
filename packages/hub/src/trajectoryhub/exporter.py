@@ -567,9 +567,9 @@ If you use this dataset, please cite:
 ```bibtex
 @misc{{agent-trajectory-hub,
     title={{Agent Trajectory Hub}},
-    author={{Liu Kai}},
+    author={{Knowlyr}},
     year={{2026}},
-    url={{https://github.com/liuxiaotong/agent-trajectory-hub}}
+    url={{https://github.com/knowlyr/knowlyr-gym}}
 }}
 ```
 """

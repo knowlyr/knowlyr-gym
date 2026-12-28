@@ -9,7 +9,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[快速开始](#快速开始--quick-start) · [环境协议](#环境协议--environment-protocol) · [注册表](#注册表--registry) · [领域配置](#领域配置--domain-profiles) · [Knowlyr 生态](#ai-data-pipeline-生态)
+[官网介绍](https://knowlyr.com/opensource/knowlyr-gym.html) · [快速开始](#快速开始--quick-start) · [环境协议](#环境协议--environment-protocol) · [注册表](#注册表--registry) · [领域配置](#领域配置--domain-profiles) · [Knowlyr 生态](#ai-data-pipeline-生态)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 **GitHub Topics**: `gym`, `agent-environment`, `registry`, `domain-profile`, `pydantic`, `mcp`
 
-为 knowlyr-agent 生态提供统一的 Gym 风格环境协议、环境注册表和领域配置，是其余 5 个子包的共享基础。
+为 knowlyr-gym 生态提供统一的 Gym 风格环境协议、环境注册表和领域配置，是其余 5 个子包的共享基础。
 
 ## 核心能力 / Core Capabilities
 
@@ -124,15 +124,15 @@ env = TimeoutWrapper(env, timeout=300)
 | 层 | 项目 | 说明 | 仓库 |
 |---|---|---|---|
 | 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/liuxiaotong/data-synth) |
-| 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/liuxiaotong/data-label) |
-| 质检 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/liuxiaotong/data-check) |
-| 质检 | **ModelAudit** | 蒸馏检测、模型指纹、身份验证 | [GitHub](https://github.com/liuxiaotong/model-audit) |
+| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/knowlyr/data-synth) |
+| 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/knowlyr/data-label) |
+| 质检 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
+| 质检 | **ModelAudit** | 蒸馏检测、模型指纹、身份验证 | [GitHub](https://github.com/knowlyr/model-audit) |
 | Agent | **KnowlyrCore** | Gym 协议、注册表、领域配置 | You are here |
-| Agent | **AgentSandbox** | Docker 执行沙箱、轨迹重放 | [GitHub](https://github.com/liuxiaotong/knowlyr-agent) |
-| Agent | **AgentRecorder** | 标准化轨迹录制、多框架适配 | [GitHub](https://github.com/liuxiaotong/knowlyr-agent) |
-| Agent | **AgentReward** | 过程级 Reward、Rubric 多维评估 | [GitHub](https://github.com/liuxiaotong/knowlyr-agent) |
+| Agent | **AgentSandbox** | Docker 执行沙箱、轨迹重放 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/sandbox) |
+| Agent | **AgentRecorder** | 标准化轨迹录制、多框架适配 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/recorder) |
+| Agent | **AgentReward** | 过程级 Reward、Rubric 多维评估 | [GitHub](https://github.com/knowlyr/knowlyr-gym/tree/main/packages/reward) |
 
 ```mermaid
 graph LR
@@ -145,5 +145,6 @@ graph LR
 ---
 
 <div align="center">
-<sub>为 Agent 生态提供统一的环境协议与共享基础</sub>
+<sub><a href="https://knowlyr.com/opensource/knowlyr-gym.html">knowlyr-gym</a> — 为 Agent 生态提供统一的环境协议与共享基础</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>
