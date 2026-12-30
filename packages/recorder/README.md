@@ -280,7 +280,7 @@ graph LR
 
 | 层 | 项目 | 说明 | 仓库 |
 |---|---|---|---|
-| 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
+| 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
 | 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
 | 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/knowlyr/data-synth) |
 | 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/knowlyr/data-label) |
@@ -431,7 +431,7 @@ src/agentrecorder/
 
 | 层 | 项目 | 说明 | 仓库 |
 |---|---|---|---|
-| 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
+| 情报 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
 | 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
 | 生产 | **DataSynth** | LLM 批量合成、种子数据扩充 | [GitHub](https://github.com/knowlyr/data-synth) |
 | 生产 | **DataLabel** | 轻量标注工具、多标注员合并 | [GitHub](https://github.com/knowlyr/data-label) |
