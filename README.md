@@ -433,13 +433,13 @@ graph LR
 
 | Layer | Project | Description | Repo |
 |:---|:---|:---|:---|
-| Discovery | **AI Dataset Radar** | Dataset competitive intelligence and trend tracking | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
-| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
+| Discovery | **AI Dataset Radar** | Dataset tracking and trend analysis | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
+| Analysis | **DataRecipe** | Schema & rubric analysis, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
 | Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
 | Quality | **DataCheck** | Rule validation, duplicate detection, distribution analysis | [GitHub](https://github.com/knowlyr/data-check) |
 | Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/knowlyr/model-audit) |
 | Deliberation | **ensoul** | Structured dialectical deliberation, persistent memory, MCP-native | [GitHub](https://github.com/knowlyr/ensoul) |
-| Identity | **knowlyr-id** | Identity system + AI employee runtime | — |
+| Identity | **knowlyr-id** | Identity & governance layer | — |
 | Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | You are here |
 
 ---
